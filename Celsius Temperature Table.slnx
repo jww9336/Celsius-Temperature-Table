@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Celsius Temperature Table/Celsius Temperature Table.vcxproj" Id="75a59504-5b55-4fa6-bde7-ca78f5d6edd9" />
+</Solution>
